@@ -1,6 +1,8 @@
 # Energy kernels: convergence to the target
 
-[Read the preliminary manuscript and supplement (PDF)](energy-kernels-ii.pdf).
+[Read the revised manuscript and supplement (PDF)](energy-kernels-ii.pdf) · [Supplement only (PDF)](energy-kernels-ii-supplement.pdf).
+
+**December 14, 2026 revision:** Updated both the manuscript and the supplement. The combined PDF typesets all six supplement sections after the main bibliography.
 
 **Matthew Rosenzweig**, *On convergence to the target for Wasserstein gradient flows of Maximum Mean Discrepancy with energy kernels*.
 
