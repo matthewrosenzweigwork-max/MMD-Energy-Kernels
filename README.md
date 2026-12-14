@@ -1,2 +1,9 @@
-# MMD-Energy-Kernels
-Preliminary manuscripts on Wasserstein gradient flows of energy-kernel maximum mean discrepancy.
+# Energy kernels: convergence to the target
+
+[Read the preliminary manuscript and supplement (PDF)](energy-kernels-ii.pdf).
+
+**Matthew Rosenzweig**, *On convergence to the target for Wasserstein gradient flows of Maximum Mean Discrepancy with energy kernels*.
+
+AI did most of the research and generated the manuscript. This is a preliminary manuscript submitted to Hexagon. The Lean formalization is in progress; this repository does not provide a completed Lean verification.
+
+The companion paper with Dejan Slepčev and Lihan Wang is available at [arXiv:2608.01182](https://arxiv.org/abs/2608.01182).
